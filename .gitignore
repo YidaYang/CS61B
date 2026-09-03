@@ -6,6 +6,11 @@
 !.expelimicate
 !.gitignore
 .class
+
+# ace-combat-web is a self-contained web project (TypeScript/HTML/CSS), not part of
+# the Java coursework tree above; its own .gitignore handles node_modules/dist there.
+!ace-combat-web/**
+
 *.log
 *.ctxt
 .mtj.tmp/

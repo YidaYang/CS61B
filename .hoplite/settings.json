@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "ports": {"preview": 3000, "additional": {}},
+  "scripts": {
+    "setup": {"enabled": true, "command": "cd ace-combat-web && npm install"},
+    "run": {"enabled": true, "command": "cd ace-combat-web && npm run dev -- --host 0.0.0.0 --port 3000"},
+    "archive": {"enabled": true, "command": null},
+    "check": {"enabled": true, "command": "cd ace-combat-web && npm run check"}
+  },
+  "mcpServers": []
+}

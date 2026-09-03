@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>苍穹王牌 | Sky Ace</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene-canvas"></canvas>
+      <canvas id="hud-canvas"></canvas>
+
+      <section id="screen-start" class="screen">
+        <div class="panel title-panel">
+          <h1>苍穹王牌 <span>SKY ACE</span></h1>
+          <p class="subtitle">网页街机空战游戏 &mdash; 原创复刻《皇牌空战》式空战玩法</p>
+          <div class="brief">
+            <h2>任务简报</h2>
+            <p>肃清岛屿领空的敌方战机，摧毁地面雷达基地与防空阵地。锁定敌机后发射导弹，或用机炮近距离扫射。小心敌方导弹与地面防空火力，切勿坠海触地。</p>
+          </div>
+          <div class="controls-grid">
+            <div><b>W / S</b><span>俯仰（爬升 / 俯冲）</span></div>
+            <div><b>A / D</b><span>横滚</span></div>
+            <div><b>Q / E</b><span>方向舵（偏航）</span></div>
+            <div><b>Shift / Ctrl</b><span>加速 / 减速</span></div>
+            <div><b>空格</b><span>机炮</span></div>
+            <div><b>F / 回车</b><span>发射锁定导弹</span></div>
+            <div><b>Shift 长按</b><span>加力燃烧（Boost）</span></div>
+            <div><b>Esc</b><span>暂停</span></div>
+          </div>
+          <button id="btn-start" class="btn-primary">开始任务 START MISSION</button>
+          <p class="hint">建议使用桌面浏览器与实体键盘游玩</p>
+        </div>
+      </section>
+
+      <section id="screen-pause" class="screen hidden">
+        <div class="panel">
+          <h2>任务暂停</h2>
+          <button id="btn-resume" class="btn-primary">继续 RESUME</button>
+          <button id="btn-restart-pause" class="btn-secondary">重新开始</button>
+          <button id="btn-exit-pause" class="btn-secondary">返回主菜单</button>
+        </div>
+      </section>
+
+      <section id="screen-end" class="screen hidden">
+        <div class="panel">
+          <h2 id="end-title">任务完成</h2>
+          <div class="end-stats">
+            <div><span>击落敌机</span><b id="stat-air">0</b></div>
+            <div><span>摧毁地面目标</span><b id="stat-ground">0</b></div>
+            <div><span>任务用时</span><b id="stat-time">00:00</b></div>
+          </div>
+          <button id="btn-restart-end" class="btn-primary">再次出击</button>
+          <button id="btn-exit-end" class="btn-secondary">返回主菜单</button>
+        </div>
+      </section>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
